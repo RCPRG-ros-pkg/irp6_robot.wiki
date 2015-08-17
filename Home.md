@@ -1,4 +1,4 @@
----+ A dual-arm system composed of two modified IRP-6 manipulators
+### A dual-arm system composed of two modified IRP-6 manipulators
 
 IRp-6 is an electric, industrial, serial manipulator.
 Originally a single IRp-6 arm possessed 5 degrees of freedom (DOFs), however both IRp-6 manipulators possessed by our Institute were extended by additional degrees of freedom (i.e. the twist of the wrist).
@@ -11,29 +11,29 @@ Both manipulators are supplemented with force-torque sensors, two-finger gripper
  
 <img src="%ATTACHURLPATH%/irp6_robot.png" alt="irp6_robot.png" width="408" height="306" />
 
----++ IRP6 software structure, development and installation
+## IRP6 software structure, development and installation
 
-   * [[Irp6Software][IRP6 software structure, development and installation]]
+* [[Irp6Software][IRP6 software structure, development and installation]]
 
----++ Testing programs without real robots
+## Testing programs without real robots
 
-   * [[Irp6TestMode][Testing programs without real robots]]
+* [[Irp6TestMode][Testing programs without real robots]]
 
----++ Running programs on real robots
+## Running programs on real robots
 
-   * [[Irp6Hardware][Running programs on real robots]]
+* [[Irp6Hardware][Running programs on real robots]]
 
 
----++ Finished student theses using IRP6 robots and ROS
+## Finished student theses using IRP6 robots and ROS
 
----+++ 2015
+# 2015
    * [[Team.AleksandraKarbarczyk][Aleksandra Karbarczyk]]: praca inżynierska - [[Theses.KarbarczykWarcabyBsc][Robot Irp6 grający w warcaby]] 
 
----+++ 2014
+# 2014
    * [[Team.MikolajKojdecki][Mikołaj Kojdecki]]: praca inżynierska - [[Theses.KojdeckiGo][Podejmowanie pionów z pojemnika]] 
    * [[Team.TomaszPokorski][Tomasz Pokorski]]: praca magisterska - [[Theses.PokorskiManipulatorKosciCzlowiek][Robot IRp-6 grający w kości w systemie ROS OROCOS]]
 
----++ Some IRP6 applications using previous control system (MRROC++)
+## Some IRP6 applications using previous control system (MRROC++)
 
 <iframe width="420" height="315" src="//www.youtube.com/embed/R2zwEaxyhY0" frameborder="0" allowfullscreen></iframe>
 
