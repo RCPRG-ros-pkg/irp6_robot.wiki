@@ -1,4 +1,4 @@
-### A dual-arm system composed of two modified IRP-6 manipulators
+# A dual-arm system composed of two modified IRP-6 manipulators
 
 IRp-6 is an electric, industrial, serial manipulator.
 Originally a single IRp-6 arm possessed 5 degrees of freedom (DOFs), however both IRp-6 manipulators possessed by our Institute were extended by additional degrees of freedom (i.e. the twist of the wrist).
@@ -26,10 +26,10 @@ Both manipulators are supplemented with force-torque sensors, two-finger gripper
 
 ## Finished student theses using IRP6 robots and ROS
 
-# 2015
+### 2015
    * [[Team.AleksandraKarbarczyk][Aleksandra Karbarczyk]]: praca inżynierska - [[Theses.KarbarczykWarcabyBsc][Robot Irp6 grający w warcaby]] 
 
-# 2014
+### 2014
    * [[Team.MikolajKojdecki][Mikołaj Kojdecki]]: praca inżynierska - [[Theses.KojdeckiGo][Podejmowanie pionów z pojemnika]] 
    * [[Team.TomaszPokorski][Tomasz Pokorski]]: praca magisterska - [[Theses.PokorskiManipulatorKosciCzlowiek][Robot IRp-6 grający w kości w systemie ROS OROCOS]]
 
