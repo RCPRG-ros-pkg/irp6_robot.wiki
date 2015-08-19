@@ -4,9 +4,9 @@ Use Ubuntu Linux
 
    * open new console
    * Set up environment variables:
-'''
+```
 source ~/ws_irp6/underlay/devel/setup.bash
-'''
+```
    * Run launch file:
 ```
 roslaunch irp6_bringup irp6-conv-nohardware.launch
