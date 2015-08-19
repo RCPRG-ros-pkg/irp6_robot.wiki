@@ -5,7 +5,7 @@ Irp6 software in its current version bases on [[Robot Operating System (ROS)|htt
 There are three main modules of software to control Irp6 robot. Every module run as a ROS node:
    * Low level real-time [[Orocos|http://www.orocos.org/]] software driver. This module is obligatory and can run both in hardware mode to control real robots and in no-hardware mode for the testing purpose.
    * No real-time, high level application specific node (usually a python script and Irpos python library)
-   * A module to compute visual data, typically created with usage of DisCODe framework. When there is no camera in the system the DisCODe ROS node is no needed. The [[Software.DisCODe.WebHome][DisCODe documentation and tutorial]] can be found at our wiki.
+   * A module to compute visual data, typically created with usage of DisCODe framework. When there is no camera in the system the DisCODe ROS node is no needed. The [[DisCODe documentation and tutorial|https://github.com/DisCODe/DisCODe/wiki]] can be found at our wiki.
 
 The low level manipulator driver can be treated as a virtual effector of robot or hardware abstraction layer. The virtual effector is implemented in C++ in Orocos robot programming framework and is executed as the real time ROS node. Its role is to: maintain low level manipulator drives control, interpolate and execute trajectory, realize position-force control, realize impedance control etc.  From the other side it creates an intuitive and effective interface for high level applications, usually written in python and run as non-realtime ROS nodes. In general this part of software is ready to be used for the large class of robotic applications. 
 
