@@ -1,8 +1,8 @@
 # Testing IRP6 programs without real robots
 
-Use Ubuntu Linux
+Use Ubuntu 14.04 Linux
 
-   * open new console
+   * Open new console
    * Set up environment variables:
 ```
 source ~/ws_irp6/underlay/devel/setup.bash
