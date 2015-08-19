@@ -11,15 +11,7 @@ Both manipulators are supplemented with force-torque sensors, two-finger gripper
  
 ![](https://github.com/RCPRG-ros-pkg/irp6_robot/blob/www/images/irp6.jpg)
 
-## IRP6 software structure, development and installation
-
 * [[IRP6 software structure, development and installation|Irp6Software]]
-
-## Testing programs without real robots
-
 * [[Testing programs without real robots|Irp6TestMode]]
-
-## Running programs on real robots
-
 * [[Running programs on real robots|Irp6Hardware]]
 
