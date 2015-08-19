@@ -8,8 +8,8 @@ As a result the Robotics Laboratory 012 of WUT is equipped with two modified Irp
    * <b>Track</b> with 7 DOFs (it is located on a moving platform - a prismatic DOF).
 
 Both manipulators are supplemented with force-torque sensors, two-finger grippers and colour cameras integreted with their end-effectors.
- 
-![](https://github.com/RCPRG-ros-pkg/irp6_robot/blob/www/images/irp6.jpg)
+
+ [[images/irp6.jpg]]
 
 * [[IRP6 software structure, development and installation|Irp6Software]]
 * [[Testing programs without real robots|Irp6TestMode]]
