@@ -1,1 +1,1 @@
-!wiki/images/irp6.jpg!
+!http://opencv.org/wp-content/themes/opencv/images/logo.png!
