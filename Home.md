@@ -9,8 +9,6 @@ As a result the Robotics Laboratory (012) is equipped with two modified Irp6 man
 
 Both manipulators are supplemented with force-torque sensors, two-finger grippers and colour cameras integreted with their end-effectors.
  
-<img src="%ATTACHURLPATH%/irp6_robot.png" alt="irp6_robot.png" width="408" height="306" />
-
 ![](https://github.com/RCPRG-ros-pkg/irp6_robot/blob/www/images/irp6.jpg)
 
 ## IRP6 software structure, development and installation
