@@ -15,5 +15,6 @@ To work with Irp6 software:
    * When there is a need to create or modify the software, we advice to use [[Software.EclipseUsage][Eclipse]] IDE for C++. Although Eclipse has some drawbacks it is very effective in usage unless it does not work fine ;) 
    * You should organize the repositories in the catkin workspace. Most of them, interesting from the developer point view, are located in a *~/ws_irp6/uderlay/src/* directory. In particular, the *irp6_robot* repository contains general purpose irp6 packages and usually does not need to be modified by students. In general all of the software created for the purpose of student thesis should be located in individual GitHub repositories. Some advices are written in [[Robots.IrposGitHub][GitHub wiki for Irp6]].
    * It is convenient to update the Irp6 software every day, by running an update script in a new console:
-<verbatim>cd ~/ws_irp6/underlay/src/irp6_robot
-./aktualizuj.bash</verbatim>
+
+'cd ~/ws_irp6/underlay/src/irp6_robot
+./aktualizuj.bash'
