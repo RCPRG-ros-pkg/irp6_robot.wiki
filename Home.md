@@ -13,7 +13,7 @@ Both manipulators are supplemented with force-torque sensors, two-finger gripper
 
 ## IRP6 software structure, development and installation
 
-* [[Irp6Software|IRP6 software structure, development and installation]]
+* [[IRP6 software structure, development and installation|Irp6Software]]
 
 ## Testing programs without real robots
 
