@@ -3,9 +3,7 @@
 ### Run and configure Eclipse
 Download and unpack <a href=https://www.eclipse.org>Eclipse IDE for C/C++ Developers</a>.
 
-To improve the indexer behavior, increase the default memory allocation in eclipse ini file e.g. 
-
-   * [[%ATTACHURL%/eclipse.ini][eclipse.ini]]
+To improve the indexer behavior, increase the default memory allocation in eclipse ini
 
 Open new console
 
