@@ -16,5 +16,7 @@ To work with Irp6 software:
    * You should organize the repositories in the catkin workspace. Most of them, interesting from the developer point view, are located in a *~/ws_irp6/uderlay/src/* directory. In particular, the *irp6_robot* repository contains general purpose irp6 packages and usually does not need to be modified by students. In general all of the software created for the purpose of student thesis should be located in individual GitHub repositories. Some advices are written in [[Robots.IrposGitHub][GitHub wiki for Irp6]].
    * It is convenient to update the Irp6 software every day, by running an update script in a new console:
 
-'cd ~/ws_irp6/underlay/src/irp6_robot
-./aktualizuj.bash'
+```
+cd ~/ws_irp6/underlay/src/irp6_robot
+./aktualizuj.bash
+```
