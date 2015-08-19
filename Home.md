@@ -17,9 +17,9 @@ Both manipulators are supplemented with force-torque sensors, two-finger gripper
 
 ## Testing programs without real robots
 
-* [[Irp6TestMode][Testing programs without real robots]]
+* [[Testing programs without real robots|Irp6TestMode]]
 
 ## Running programs on real robots
 
-* [[Irp6Hardware][Running programs on real robots]]
+* [[Running programs on real robots|Irp6Hardware]]
 
