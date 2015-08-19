@@ -1,8 +1,8 @@
 # A software to control a dual-arm system composed of two modified IRP-6 manipulators
 
 IRp-6 is an electric, industrial, serial manipulator.
-Originally a single IRp-6 arm possessed 5 degrees of freedom (DOFs), however both IRp-6 manipulators possessed by our Institute were extended by additional degrees of freedom (i.e. the twist of the wrist).
-As a result the Robotics Laboratory (012) is equipped with two modified Irp6 manipulators, called:
+Originally a single IRp-6 arm possessed 5 degrees of freedom (DOFs), however both IRp-6 manipulators possessed by our [Institute](http://robotyka.ia.pw.edu.pl/robots/) were extended by additional degrees of freedom (i.e. the twist of the wrist).
+As a result the Robotics Laboratory 012 of WUT is equipped with two modified Irp6 manipulators, called:
 
    * <b>Postument</b> - with 6 degrees of freedom.
    * <b>Track</b> with 7 DOFs (it is located on a moving platform - a prismatic DOF).
