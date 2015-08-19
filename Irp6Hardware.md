@@ -13,7 +13,7 @@
 <verbatim>ssh gerwazy</verbatim>
    * Set up environment variables:
 <verbatim>source ~/ws_irp6/underlay/devel/setup.bash</verbatim>
-   * Check if you are permitted to execute processes (your user have to be added to =terminal= and =iocard= group):
+   * Check if you are permitted to execute processes (your user have to be added to *terminal* and *iocard* group):
 ```
 groups
 ```
