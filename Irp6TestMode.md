@@ -7,7 +7,13 @@ Use Ubuntu 14.04 Linux
 ```
 source ~/ws_irp6/underlay/devel/setup.bash
 ```
-   * Run launch file:
+   * Run launch file, to run roscore, robot state publisher and diagnostic aggregator. Do not close this console until you work. If multiple deployers are started (called by one ore various users), only one irp6-common.launch script should be active:
+```
+roslaunch irp6_bringup irp6-common.launch
+```
+* in new console:
+ * first source ros
+ * then run deployer. e.g.
 ```
 roslaunch irp6_bringup irp6-conv-nohardware.launch
 ```
