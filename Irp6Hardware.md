@@ -1,5 +1,6 @@
 ## Running programs on the real robots in 012 laboratory
 
+
 ### Turning on hardware using control panel
 
    * Make sure that emergency stop is nearby.
@@ -9,36 +10,28 @@
    * Use black keys to turn of power of particular robots 
 
 ### Running the software on PC
-   * Use ssh to log in on gerwazy host:
-<verbatim>ssh gerwazy</verbatim>
-   * Set up environment variables:
-<verbatim>source ~/ws_irp6/underlay/devel/setup.bash</verbatim>
-   * Check if you are permitted to execute processes (your user have to be added to *terminal* and *iocard* group):
-```
-groups
-```
-
-* In new console source ros and run irp6-common.launch file (only one per PC is valid),
-
-* in new console run deployer launch file, e.g.:
-```
-roslaunch irp6_bringup irp6-conv-hardware.launch
-```
-* in new console run rqt to synchronise and monitor robots
- * first source ROS
- * Then 
+* The robot hardware communicates with *gerwazy* host, hence the deployers and irp6-common.launch should be activated on that hosts
+* Remember that in every new ROS console you should source ROS
+* If the console is activated on other host then *gerwazy*  (on localhost)  the export command is additionally needed
 ```
 export ROS_MASTER_URI=http://gerwazy:11311
 ```
- * run rqt
+
+* In new console (on gerwazy) run irp6-common.launch file (only one per PC is valid)
+```
+roslaunch irp6-bringup irp6-common.launch
+```
+* in new console (on gerwazy) run deployer launch file, e.g.:
+```
+roslaunch irp6_bringup irp6-conv-hardware.launch
+```
+* in new console (on localhost) run rqt to synchronise and monitor robots
 ```
 rqt
 ```
  * in rqt activate Irp6 Dashboard plugin
-* You can run RViz in other console
- * first source ROS
- * Then export ROS_MASTER_URI
- * finally run rviz
+
+* You can run RViz in other console (on localhost) 
 ```
 rosrun rviz rviz
 ```
