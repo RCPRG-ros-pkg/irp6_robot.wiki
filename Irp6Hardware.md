@@ -24,13 +24,21 @@ groups
 ```
 roslaunch irp6_bringup irp6-conv-hardware.launch
 ```
-   * Wait till synchronization is completed
-* You can run RViz in other console
+* in new console run rqt to synchronise and monitor robots
  * first source ROS
  * Then 
 ```
 export ROS_MASTER_URI=http://gerwazy:11311
 ```
+ * run rqt
+```
+rqt
+```
+ * in rqt activate Irp6 Dashboard plugin
+* You can run RViz in other console
+ * first source ROS
+ * Then export ROS_MASTER_URI
+ * finally run rviz
 ```
 rosrun rviz rviz
 ```
