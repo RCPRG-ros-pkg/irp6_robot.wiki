@@ -42,7 +42,8 @@ rosrun rviz rviz
 ## Shutting down the IRp-6 hardware and driver
 
 ### On PC
-   * Kill Orocos' component in console with "Ctrl+C" and "Ctrl+D".
+* Kill deployer with "Ctrl+C" and "Ctrl+D".
+* If no other users are running theirs deployers kill irp6-common.launch console
 
 ### On robot control panel
    * Press emergency stop or "STOP" button on panel.
