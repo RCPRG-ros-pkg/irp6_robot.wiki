@@ -17,23 +17,26 @@
 ```
 groups
 ```
-   * Run launch file:
+
+* In new console source ros and run irp6-common.launch file (only one per PC is valid),
+
+* in new console run deployer launch file, e.g.:
 ```
 roslaunch irp6_bringup irp6-conv-hardware.launch
 ```
    * Wait till synchronization is completed
-   * You can run RViz in other console
-      * first source ROS
-      * Then 
+* You can run RViz in other console
+ * first source ROS
+ * Then 
 ```
 export ROS_MASTER_URI=http://gerwazy:11311
 ```
 ```
 rosrun rviz rviz
 ```
-   * If you run RViz the first time some extra operations are needed
-      * click Add, then choose rviz->RobotModel
-      * in GlobalOptions change FixedFrame to *world*
+ * If you run RViz the first time some extra operations are needed
+  * click Add, then choose rviz->RobotModel
+  * in GlobalOptions change FixedFrame to *world*
 
 ## Shutting down the IRp-6 hardware and driver
 
