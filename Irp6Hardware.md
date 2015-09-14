@@ -19,7 +19,7 @@ export ROS_MASTER_URI=http://gerwazy:11311
 
 * In new console (on gerwazy) run irp6-common.launch file (only one per PC is valid)
 ```
-roslaunch irp6-bringup irp6-common.launch
+roslaunch irp6_bringup irp6-common.launch
 ```
 * in new console (on gerwazy) run deployer launch file, e.g.:
 ```
