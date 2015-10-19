@@ -6,7 +6,7 @@ The first stages are needed only at home (the lab PCs are already prepared for t
 
    * Be sure that ROS is installed http://wiki.ros.org/indigo/Installation/Ubuntu
    * Install system dependencies
-      * *sudo apt-get install ncurses-dev ruby-full OmniORB omniidl libomniorb4-dev libxerces-c-dev doxygen google-mock ros-indigo-controller-manager-msgs libcomedi0 libcomedi-dev*
+      * *sudo apt-get install ncurses-dev ruby-full OmniORB omniidl libomniorb4-dev libxerces-c-dev doxygen google-mock ros-indigo-controller-manager-msgs libcomedi0 libcomedi-dev python-catkin-tools*
 
 Then, both at home and at the lab do the following:
 
