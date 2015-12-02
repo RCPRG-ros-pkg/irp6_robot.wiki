@@ -55,7 +55,7 @@ Now you can build your project in Eclipse using <b>Project->Build All</b>.
 ### Code formatter
 Import the code style for your C++ code:
 C/C++ General -> Formatter - > Enable project specific -> import -> eclipse-cpp-google-style.xml
-   * The file is stored in main repository of the project (e.g. for irp6 *ws_irp6/underlay/src/irp6_robot/eclipse-cpp-google-style.xml*)
+   * The file is stored in main repository of the project (e.g. for irp6 *scripts/eclipse-cpp-google-style.xml*)
    * Please, use the formatter any time you safe the files. 
 
 ### Code style and cpplint errors
