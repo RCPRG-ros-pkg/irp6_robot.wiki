@@ -9,7 +9,7 @@ Open new console
 
 Source your workspace if you have not done it before.
 
-   * e.g. for irp6: ```source ws_irp6/underlay/devel/setup.bash```
+   * e.g. for irp6: ```source ws_irp6/robot/devel_isolated/setup.bash```
 
 
 Run Eclipse in the same console.
@@ -22,7 +22,7 @@ Choose proper eclipse workspace (e.g. for irp6 *ws_irp6*)
 
 Select <b>File->New->Makefile Project from Existing Code</b>.
 
-Select catkin workspace that you want to build in Eclipse (for example <i>underlay</i> folder in your IRPOS workspace *~/ws_irp6/underlay*).
+Select catkin workspace that you want to build in Eclipse (for example <i>robot</i> folder in your IRPOS workspace *~/ws_irp6/robot*).
 
 Right-click on your project and select <b>Properties</b>. 
 
