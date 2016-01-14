@@ -1,12 +1,12 @@
 ## Installation IRPOS (based on ROS/OROCOS) system from sources
 
-The irp6 control software was tested on indigo version of Ubuntu Linux. This system is installed in the WUT RCPRG laboratories and we advise to use the same system for the testing purpose at home.
+The irp6 control software was tested on jade version of Ubuntu Linux. This system is installed in the WUT RCPRG laboratories and we advise to use the same system for the testing purpose at home.
 
 The first stages are needed only at home (the lab PCs are already prepared for the next steps)
 
-   * Be sure that ROS is installed http://wiki.ros.org/indigo/Installation/Ubuntu
+   * Be sure that ROS is installed http://wiki.ros.org/jade/Installation/Ubuntu
    * Install system dependencies
-      * *sudo apt-get install ncurses-dev ruby-full OmniORB omniidl libomniorb4-dev libxerces-c-dev doxygen google-mock ros-indigo-controller-manager-msgs libcomedi0 libcomedi-dev python-catkin-tools*
+      * *sudo apt-get install ncurses-dev ruby-full OmniORB omniidl libomniorb4-dev libxerces-c-dev doxygen google-mock ros-jade-controller-manager-msgs libcomedi0 libcomedi-dev python-catkin-tools*
 
 Then, both at home and at the lab do the following:
 
@@ -14,7 +14,7 @@ Then, both at home and at the lab do the following:
    * open console
    * source ros setup
 ```
-source /opt/ros/indigo/setup.bash
+source /opt/ros/jade/setup.bash
 ```
    * go to the directory where *irp6_setup.sh* is downloaded
    * change the *irp6_setup.sh* mode
