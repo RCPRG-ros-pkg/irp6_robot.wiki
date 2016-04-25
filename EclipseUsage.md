@@ -62,7 +62,7 @@ C/C++ General -> Formatter - > Enable project specific -> import -> eclipse-cpp-
 
 Install eclipse plug-in from https://marketplace.eclipse.org/content/cppstyle.
    * Check if cpplint.py is installed in your system, and check the path to this file. This script is already installed at our labs.
-      * If not download the <a href="files/cpplint.py"> cpplint.py file</a>, change its extension to *.py*, add executable attribute and add its directory to system path.
+      * If not download the <a href="files/cpplint.py"> cpplint.py</a> file, add executable attribute and add its directory to system path.
    * In project settings check CppStyle -> Enable project specific settings -> Run cpplint on save. The cpplint warnings will be shown in the problems tab any time you save the file.
    * Before committing the files it is obligatory to remove all of the cpplint errors. Most of them occur, when you do not use proper code formatter.
 
