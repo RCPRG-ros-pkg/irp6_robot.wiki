@@ -8,17 +8,12 @@ The first stages are needed only at home (the lab PCs are already prepared for t
    * Install system dependencies (ubuntu 14.04)
       * *sudo apt-get install ncurses-dev ruby-full OmniORB omniidl libomniorb4-dev libxerces-c-dev doxygen libreadline-dev google-mock ros-jade-controller-manager-msgs libcomedi0 libcomedi-dev python-catkin-tools python-wstool*
    * Install system dependencies (ubuntu 16.04)
-      * *sudo apt-get install ncurses-dev ruby-full OmniORB omniidl libomniorb4-dev libxerces-c-dev doxygen libreadline-dev google-mock ros-jade-controller-manager-msgs libcomedi0 libcomedi-dev python-catkin-tools python-wstool*
       * *sudo apt-get install libncurses5-dev ruby-full omniorb omniidl libomniorb4-dev libxerces-c-dev doxygen libreadline-dev google-mock ros-kinetic-controller-manager-msgs libcomedi0 libcomedi-dev python-catkin-tools python-wstool*
 
 Then, both at home and at the lab do the following:
 
    * Download [[script|https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/irp6_setup.sh]] file (use save as)
    * open console
-   * source ros setup
-```
-source /opt/ros/jade/setup.bash
-```
    * go to the directory where *irp6_setup.sh* is downloaded
    * change the *irp6_setup.sh* mode
 ```
