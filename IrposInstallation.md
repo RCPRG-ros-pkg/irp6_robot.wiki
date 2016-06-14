@@ -5,8 +5,11 @@ The irp6 control software was tested on jade version of Ubuntu Linux. This syste
 The first stages are needed only at home (the lab PCs are already prepared for the next steps)
 
    * Be sure that ROS is installed http://wiki.ros.org/jade/Installation/Ubuntu
-   * Install system dependencies
+   * Install system dependencies (ubuntu 14.04)
       * *sudo apt-get install ncurses-dev ruby-full OmniORB omniidl libomniorb4-dev libxerces-c-dev doxygen libreadline-dev google-mock ros-jade-controller-manager-msgs libcomedi0 libcomedi-dev python-catkin-tools python-wstool*
+   * Install system dependencies (ubuntu 16.04)
+      * *sudo apt-get install ncurses-dev ruby-full OmniORB omniidl libomniorb4-dev libxerces-c-dev doxygen libreadline-dev google-mock ros-jade-controller-manager-msgs libcomedi0 libcomedi-dev python-catkin-tools python-wstool*
+      * *sudo apt-get install libncurses5-dev ruby-full omniorb omniidl libomniorb4-dev libxerces-c-dev doxygen libreadline-dev google-mock ros-kinetic-controller-manager-msgs libcomedi0 libcomedi-dev python-catkin-tools python-wstool*
 
 Then, both at home and at the lab do the following:
 
