@@ -12,7 +12,7 @@ The first stages are needed only at home (the lab PCs are already prepared for t
 
 Then, both at home and at the lab do the following:
 
-   * Download [[script|https://raw.githubusercontent.com/RCPRG-ros-pkg/RCPRG_rosinstall/master/irp6_setup.sh]] file (use save as)
+   * Download [[script|https://raw.githubusercontent.com/RCPRG-ros-pkg/irp6_robot/stable/scripts/irp6_setup.sh]] file (use save as)
    * open console
    * go to the directory where *irp6_setup.sh* is downloaded
    * change the *irp6_setup.sh* mode
