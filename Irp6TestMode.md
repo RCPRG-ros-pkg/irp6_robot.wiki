@@ -1,7 +1,5 @@
 # Testing IRP6 programs without real robots
 
-Use Ubuntu 14.04 Linux
-
    * Open new console
    * Set up environment variables:
 ```
