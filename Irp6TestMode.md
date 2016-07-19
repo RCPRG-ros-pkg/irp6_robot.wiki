@@ -5,7 +5,7 @@
 ```
 source ~/ws_irp6/robot/devel_isolated/setup.bash
 ```
-   * Run irp6-common.launch file, to run roscore, robot state publisher and diagnostic aggregator. Do not close this console until you work. If multiple deployers are started (called by one ore various users), only one irp6-common.launch script should be active:
+   * Run irp6-common.launch file, to run roscore, robot state publisher and diagnostic aggregator. Do not close this console until you work. If multiple deployers are started (called by one ore various users), only one irp6-common.launch script should be active on particular PCs:
 ```
 roslaunch irp6_bringup irp6-common.launch
 ```
