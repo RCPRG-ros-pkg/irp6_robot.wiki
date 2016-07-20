@@ -18,7 +18,7 @@ If you downloaded IRPOS by [[this tutorial|IrposInstallation]], GitHub repositor
 
    * go to the package folder
 ```
-cd ~/ws_irp6/underlay/src/irp6_robot
+cd ~/ws_irp6/robot/src/irp6_robot
 ```
    * add remote repository
 ```
