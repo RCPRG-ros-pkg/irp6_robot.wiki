@@ -1,6 +1,6 @@
 # IRP6 software structure, development and installation
 
-Irp6 software in its current version bases on [[Robot Operating System (ROS)|http://wiki.ros.org/]] and was tested on the Ubuntu 16.04 distribution of Linux operating system. We advice to pass [[the ROS tutorials|http://wiki.ros.org/ROS/Tutorials]] to become familiar with ROS, before one starts to program the robots. We also use git and GitHub as a standard, obligatory collaboration platform. Please learn how to use [[GitHub|https://github.com/]], before you start to develop your software.
+Irp6 software in its current version bases on [[Robot Operating System (ROS)|http://wiki.ros.org/]] and supports the Ubuntu 16.04 Linux operating system and ROS Kinetic. We advice to pass [[the ROS tutorials|http://wiki.ros.org/ROS/Tutorials]] to become familiar with ROS, before one starts to program the robots. We also use git and GitHub as a standard, obligatory collaboration platform. Please learn how to use [[GitHub|https://github.com/]], before you start to develop your software.
 
 There are three main modules of software to control Irp6 robot. Every module run as a ROS node:
    * Low level real-time [[Orocos|http://www.orocos.org/]] software driver. This module is obligatory and can run both in hardware mode to control real robots and in no-hardware mode for the testing purpose.
