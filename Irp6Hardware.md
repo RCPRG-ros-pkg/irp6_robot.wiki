@@ -1,4 +1,5 @@
-## Running programs on the real robots in 012 laboratory
+# Running programs on the real robots in 012 laboratory 
+
 
 
 ### Turning on hardware using control panel
@@ -11,7 +12,10 @@
 
 ### Running the software on PC
 * The robot hardware communicates with *gerwazy* host, hence the deployers and irp6-common.launch should be activated on that hosts
-* Remember that in every new ROS console you should source ROS, i.e. the custom one or */opt/ws_irp6_/setup.bash*
+* Remember that in every new ROS console you should source ROS, i.e. the custom one or 
+```
+source ~/ws_irp6/robot/devel_isolated/setup.bash
+```
 * If the console is activated on other host then *gerwazy*  (on localhost)  the export command is additionally needed
 ```
 export ROS_MASTER_URI=http://gerwazy:11311
@@ -38,7 +42,7 @@ rosrun rviz rviz
  * If you run RViz the first time some extra operations are needed
   * click Add, then choose rviz->RobotModel
   * in GlobalOptions change FixedFrame to *world*
-
+ * the exemplary scripts to command the robot are located in *scripts* directory of *irp6_bringup* package
 ## Shutting down the IRp-6 hardware and driver
 
 ### On PC
@@ -48,3 +52,12 @@ rosrun rviz rviz
 ### On robot control panel
    * Press emergency stop or "STOP" button on panel.
    * Switch power of by turning key "ZAS" left.
+
+# Running programs in test mode laboratory 
+
+In general this mode is very similar in running to *hardware* one with a few exceptions:
+   * every ROS node can be run on localhost
+   * instead of *hardware* on the *nohardware* deployer should be run, e.g.
+```
+roslaunch irp6_bringup irp6-conv-nohardware.launch
+```
