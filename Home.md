@@ -7,7 +7,7 @@ As a result the Robotics Laboratory 012 of WUT is equipped with two modified Irp
    * <b>Postument</b> - with 6 degrees of freedom.
    * <b>Track</b> with 7 DOFs (it is located on a moving platform - a prismatic DOF).
 
-Both manipulators are supplemented with force-torque sensors, two-finger grippers and colour cameras integreted with their end-effectors.
+Both manipulators are supplemented with force-torque sensors, two-finger grippers and colour cameras integrated with their end-effectors.
 
  [[images/irp6.jpg]]
 
