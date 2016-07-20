@@ -43,6 +43,7 @@ rosrun rviz rviz
   * click Add, then choose rviz->RobotModel
   * in GlobalOptions change FixedFrame to *world*
  * the exemplary scripts to command the robot are located in *scripts* directory of *irp6_bringup* package
+
 ## Shutting down the IRp-6 hardware and driver
 
 ### On PC
