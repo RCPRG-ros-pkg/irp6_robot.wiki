@@ -13,17 +13,9 @@ The software can run in two major modes:
    * *hardware* to control the real manipulators
    * *nohardware* to run the software without usage of real robots
 
-The software can run both in laboratories of Robot Programing Group (012, P109) at Electronic Faculty and on other PCs (students notebooks etc.). The Robot Programing Group laboratories are prepared to compile and run IRpOS, i.e. the required ROS and OROCOS packages are installed. On other PCs it is needed to be done by the user. In the Robot Programing Group laboratories there is a ready to run version of IRpOS located at /opt/ws_irp6. For the purpose of IRpOS development in Robot Programing Group laboratories or at other PCs the IRpOS packages can be compiled with the following procedure. The hardware mode can be run only in 012 laboratory. The software mode can be run on every PC with properly installed IRpOS. 
-
+The software can run both in laboratories of Robot Programing Group (012, P109) at Electronic Faculty and on other PCs (student's notebooks etc.). The Robot Programing Group laboratories are prepared to compile and run IRpOS, i.e. the required ROS and OROCOS packages are installed. On other PCs it is needed to be [[done by the user|UbuntuPreperation]]. In the Robot Programing Group laboratories there is a ready to run version of IRpOS located at */opt/ws_irp6* and prepared with a [custom jenkins build sewer](https://www.robotyka.ia.pw.edu.pl/build/job/WS_IRp6_release/). For the purpose of IRpOS development in Robot Programing Group laboratories or at other PCs the IRpOS packages can be [[installation with the following procedure|IrposInstallation]] to create the catkin workspace and compile the source codes. The [[hardware mode|Irp6Hardware]] can be run only in 012 laboratory. The [[no hardware mode|Irp6TestMode]] can be run on every PC with properly installed IRpOS. 
 
 To work with IRp6 software:
    * You need to create your own Github account (if you do not have one)
-   * Initially, the software needs to be installed and compiled. Please follow the [[installation procedure|IrposInstallation]] to create the catkin workspace and compile the source codes.
    * When there is a need to create or modify the software, we advice to use [[Eclipse|EclipseUsage]] IDE for C++. Although Eclipse has some drawbacks it is very effective in usage unless it does not work fine ;) 
-   * You should organize the repositories in the catkin workspace. Most of them, interesting from the developer point view, are located in a *~/ws_irp6/uderlay/src/* directory. In particular, the *irp6_robot* repository contains general purpose irp6 packages and usually does not need to be modified by students. In general all of the software created for the purpose of student thesis should be located in individual GitHub repositories. Some advices are written in [[GitHub wiki for Irp6|IrposGitHub]].
-   * It is convenient to update the Irp6 software every day, by running an update script in a new console:
-
-```
-cd ~/ws_irp6/underlay/src/irp6_robot
-./aktualizuj.bash
-```
+   * You should organize the repositories in the catkin workspace. In general all of the software created for the purpose of student thesis should be located in individual GitHub repositories. Some advices are written in [[GitHub wiki for Irp6|IrposGitHub]]
