@@ -14,7 +14,7 @@
 * The robot hardware communicates with *gerwazy* host, hence the deployers and irp6-common.launch should be activated on that hosts
 * Remember that in every new ROS console you should source ROS, i.e. the custom one or 
 ```
-source ~/ws_irp6/robot/devel_isolated/setup.bash
+source ~/opt/ws_irp6/setup.bash
 ```
 * If the console is activated on other host then *gerwazy*  (on localhost)  the export command is additionally needed
 ```
