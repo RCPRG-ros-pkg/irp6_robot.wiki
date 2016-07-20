@@ -53,7 +53,7 @@ rosrun rviz rviz
    * Press emergency stop or "STOP" button on panel.
    * Switch power of by turning key "ZAS" left.
 
-## Running IRpOS in test mode
+## Running IRpOS in test (nohardware) mode
 
 In general this mode is very similar in running to *hardware* one with a few exceptions:
    * every ROS node can be run on localhost
