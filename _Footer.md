@@ -1,1 +1,1 @@
-IRpOS
+IRpOS - IRp6 operating system
