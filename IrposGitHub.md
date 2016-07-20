@@ -52,7 +52,7 @@ When your software is vital for the whole system you should make make a pull req
 
 ## Working with your repository
    * Firstly create your repository at GitHub www page
-   * Then, clone it in *~/ws_irp6/underlay/src/* directory
+   * Then, clone it in *~/ws_irp6/robot/src/* directory
    * Refresh the Eclipse project to see the new directories
    * Create Ros packages in your repository, especially bringup package
    * Follow the general source code maintenance and compilation rules for [[Eclipse|EclipseUsage]]
