@@ -13,7 +13,7 @@ chmod +x irp6_setup.sh
 ```
    * Before continue make sure that your github account is configured properly.
       * if not look at this help *https://help.github.com/articles/generating-ssh-keys*
-   * Run the script with the destination directory as an argument. [It automatically downloads and installs the entire workspace.] 
+   * Run the script with the destination directory as an argument. [It automatically downloads and installs the entire workspace.] Follow the installation instructions appearing on the console.
 ```
 ./irp6_setup.sh ~/ws_irp6
 ```
