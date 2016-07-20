@@ -1,4 +1,4 @@
-## Running IRPOS in *hardware* and *nohardware* modes
+# Running IRPOS in *hardware* and *nohardware* modes
 ## Running IRPOS on the real robots in 012 laboratory 
 
 ### Turning on hardware using control panel
