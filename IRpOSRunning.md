@@ -24,6 +24,10 @@ export ROS_MASTER_URI=http://gerwazy:11311
 ```
 roslaunch irp6_bringup irp6-common.launch
 ```
+or
+```
+rosrun irp6_bringup run_common.sh
+```
 * in new console (on gerwazy) run deployer launch file, e.g.:
 ```
 roslaunch irp6_bringup irp6-conv-hardware.launch
