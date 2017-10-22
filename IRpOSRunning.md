@@ -20,11 +20,7 @@ source ~/opt/ws_irp6/setup.bash
 export ROS_MASTER_URI=http://gerwazy:11311
 ```
 
-* In new console (on gerwazy) run irp6-common.launch file (only one per PC is valid)
-```
-roslaunch irp6_bringup irp6-common.launch
-```
-or
+* In new console (on gerwazy) run irp6-common.launch file (only one per PC is valid so special script was created)
 ```
 rosrun irp6_bringup run_common.sh
 ```
