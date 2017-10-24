@@ -10,7 +10,7 @@
    * Use black keys to turn of power of particular robots 
 
 ### Running the software on PC
-* The robot hardware communicates with *gerwazy* host, hence the deployers and irp6-common.launch should be activated on that hosts
+* The robot hardware communicates with *gerwazy* host, hence the deployers and irp6-common-realclock.launch should be activated on that hosts
 * Remember that in every new ROS console you should source ROS, i.e. the custom one or 
 ```
 source ~/opt/ws_irp6/setup.bash
@@ -20,9 +20,9 @@ source ~/opt/ws_irp6/setup.bash
 export ROS_MASTER_URI=http://gerwazy:11311
 ```
 
-* In new console (on gerwazy) run irp6-common.launch file (only one per PC is valid so special script was created)
+* In new console (on gerwazy) run irp6-common-realclock.launch file (only one per PC is valid so special script was created)
 ```
-rosrun irp6_bringup run_common.sh
+rosrun irp6_bringup run_common_realclock.sh
 ```
 * in new console (on gerwazy) run deployer launch file, e.g.:
 ```
@@ -47,7 +47,7 @@ rosrun rviz rviz
 
 ### On PC
 * Kill deployer with "Ctrl+C" and "Ctrl+D".
-* If no other users are running theirs deployers kill irp6-common.launch console
+* If no other users are running theirs deployers kill irp6-common-realclock.launch console
 
 ### On robot control panel
    * Press emergency stop or "STOP" button on panel.
@@ -56,6 +56,7 @@ rosrun rviz rviz
 ## Running IRpOS in test (nohardware) mode
 
 In general this mode is very similar in running to *hardware* one with a few exceptions:
+   * run irp6-common-simclock.launch
    * every ROS node can be run on localhost
    * instead of *hardware* on the *nohardware* deployer should be run, e.g.
 ```
